@@ -1,0 +1,7 @@
+{
+  "name": "Gemini Godlike DAW",
+  "description": "Godlike AI-powered Digital Audio Workstation for music production with polyphonic synth, drum sequencer, piano roll, multitrack arranger, audio effects, and Gemini AI music composition copilot.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
+
